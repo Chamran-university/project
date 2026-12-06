@@ -1,2 +1,2 @@
 # project
-Web Design Class Project Repository.
+Web Design Class Project Repository. 
